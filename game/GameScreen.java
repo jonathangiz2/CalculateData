@@ -2,18 +2,23 @@ package game;
 
 
 import java.util.ArrayList;
-import entitys.Fighter;
+import entitys.ObjectFighter;
 import java.util.Scanner;
-import enums.FighterType;
 
 
 public class GameScreen {
 	
+	// game manager, main loop
+	static boolean running = true; 
+	
 	public Scanner input = new Scanner(System.in);
 	
-	static boolean running = true;
 	
-	ArrayList<Fighter> fighterList;
+	
+	
+	// RESOURCE CREATION
+	
+	ArrayList<ObjectFighter> fighterList;
 	
 	public GameScreen() {
 		
@@ -23,14 +28,13 @@ public class GameScreen {
 		
 	}
 	
-	
-	ArrayList<Fighter> brawlersList;
+
 	
 	
 	public void run() {
 		
 		
-		fighterList = new ArrayList<Fighter>();
+		
 		
 		
 		
@@ -46,8 +50,8 @@ public class GameScreen {
 	
 	public void render() {
 		while (GameScreen.running) {
-			
-			
+			System.out.println("SUCCESSFULLY EXECUTED");
+;			
 			
 			
 			

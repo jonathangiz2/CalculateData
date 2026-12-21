@@ -1,8 +1,9 @@
 package com.jonaaagiz.lens;
 
 import java.util.Scanner;
-import entitys.Fighter;
+import entitys.ObjectFighter;
 import game.GameScreen;
+import enums.FighterType;
 
 
 
@@ -16,7 +17,10 @@ public class Main {
      
     
     static public void main(String[] args) {
-       
+        
+        
+        ObjectFighter figtherBandit = new ObjectFighter("BANDIT", FighterType.DAMAGE_DEALER);
+        
        
         GameScreen app = new GameScreen();
         

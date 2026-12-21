@@ -2,7 +2,8 @@ package com.jonaaagiz.lens.managers;
 
 
 import java.util.ArrayList;
-import entitys.Fighter;
+import entitys.ObjectFighter;
+import android.util.JsonReader;
 
 
 
@@ -10,12 +11,22 @@ import entitys.Fighter;
 
 class FighterManager {
 	
-	ArrayList<Fighter> Fighters = new ArrayList<Fighter>();
 	
 	
-	public String addFighter(Fighter fighter) {
+	
+	ArrayList<ObjectFighter> Fighters = new ArrayList<ObjectFighter>();
+	
+	
+	
+	
+	public String addFighter(ObjectFighter fighter) {
+		
+		
+		
+		
+		
 		Fighters.add(fighter);
-		return "Agregado " + fighter.name;
+		return "added to the list" + fighter.name;
 	}
 	
 	
