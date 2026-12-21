@@ -2,9 +2,9 @@ package game;
 
 
 import java.util.ArrayList;
-import entitys.Brawlers;
+import entitys.Fighter;
 import java.util.Scanner;
-import enums.BrawlerType;
+import enums.FighterType;
 
 
 public class GameScreen {
@@ -13,26 +13,24 @@ public class GameScreen {
 	
 	static boolean running = true;
 	
-	
-	Brawlers shelly;
-	
-	
+	ArrayList<Fighter> fighterList;
 	
 	public GameScreen() {
 		
 		
-		Brawlers Shelly = new Brawlers("Shelly", BrawlerType.DESTRUCTOR);
+		
 		
 		
 	}
 	
 	
-	ArrayList<Brawlers> brawlersList;
+	ArrayList<Fighter> brawlersList;
 	
 	
 	public void run() {
 		
-		brawlersList = new ArrayList<Brawlers>();
+		
+		fighterList = new ArrayList<Fighter>();
 		
 		
 		
@@ -48,7 +46,7 @@ public class GameScreen {
 	
 	public void render() {
 		while (GameScreen.running) {
-			System.out.println(shelly.name);
+			
 			
 			
 			

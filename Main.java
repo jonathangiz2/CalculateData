@@ -1,10 +1,16 @@
 package com.jonaaagiz.lens;
 
 import java.util.Scanner;
-import entitys.Brawlers;
+import entitys.Fighter;
 import game.GameScreen;
 
 
+
+/*
+
+-------- version 3 --------
+
+*/
 
 public class Main {
      
@@ -12,9 +18,16 @@ public class Main {
     static public void main(String[] args) {
        
        
-        
         GameScreen app = new GameScreen();
-        app.run();
+        
+        
+       
+        try {
+            app.run();
+        } catch (Exception NullPointerException) {
+            System.out.println("Error starting the program, there is a NullPointerException");
+        }
+        
             
         
         

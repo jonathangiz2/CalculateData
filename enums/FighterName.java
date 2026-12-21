@@ -1,0 +1,11 @@
+
+
+
+enum FigtherName {
+	
+	BANDIT,
+	GUNMAN
+	
+	
+	
+}
